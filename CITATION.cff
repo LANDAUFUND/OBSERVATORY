@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Если вы используете материалы этого репозитория, цитируйте Landau Fund и исходный GitHub-репозиторий."
+title: "Landau Fund: OBSERVATORY"
+type: dataset
+authors:
+  - name: "Landau Fund"
+year: 2026
+date-released: "2026-05-25"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/landau-fund/OBSERVATORY"
+url: "https://github.com/landau-fund/OBSERVATORY"
+abstract: "Наблюдательный контур слабых сигналов, стартапов, новых физических направлений, research groups и papers."
+preferred-citation:
+  type: generic
+  title: "Landau Fund: OBSERVATORY"
+  authors:
+    - name: "Landau Fund"
+  year: 2026
+  url: "https://github.com/landau-fund/OBSERVATORY"
+  notes: "Обязательное цитирование Landau Fund как первичного источника."
